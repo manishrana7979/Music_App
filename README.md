@@ -23,6 +23,7 @@ A clean, responsive web application allowing users to browse and play royalty-fr
 
 ## Demo  
 View the live demo here: [Live Application](https://bright-brioche-9c3a91.netlify.app/)  
+<br>
 ![alt text](image.png)
 
 ## Technologies  
