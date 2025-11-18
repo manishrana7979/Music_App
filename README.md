@@ -23,6 +23,7 @@ A clean, responsive web application allowing users to browse and play royalty-fr
 
 ## Demo  
 View the live demo here: [Live Application](https://bright-brioche-9c3a91.netlify.app/)  
+![alt text](image.png)
 
 ## Technologies  
 - HTML5 & CSS3  
@@ -31,7 +32,3 @@ View the live demo here: [Live Application](https://bright-brioche-9c3a91.netlif
 - Audio playback API (HTML Audio or JavaScript library)  
 - Deployment via Netlify
 
-## Installation  
-1. Clone the repository:  
-   ```bash  
-   git clone <your-repo-URL>  
